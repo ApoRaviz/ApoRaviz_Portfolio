@@ -1,0 +1,50 @@
+<div class="chapter-content mx-auto w-full max-w-[1160px]">
+  <div appReveal class="chapter-meta mb-4 flex items-baseline gap-[14px]">
+    <span class="font-mono text-xs uppercase tracking-[4px] text-primary">
+      Chapter {{ nav.numberOf('education') }}
+    </span>
+    <span aria-hidden="true" class="h-px flex-1 bg-[linear-gradient(90deg,rgba(232,106,28,0.4),transparent)]"></span>
+    <span class="font-mono text-[11px] text-ink-faint">Education</span>
+  </div>
+  <h2
+    id="education-heading"
+    appReveal="60"
+    class="chapter-heading mb-[34px] font-display text-[clamp(34px,5.5vw,60px)] font-normal tracking-[-1px] text-ink"
+  >
+    Foundations of <span class="italic text-primary-light">my journey</span>
+  </h2>
+
+  <div class="flex flex-col gap-4">
+    @for (entry of data.education(); track entry.id) {
+      <article appReveal class="book-panel rounded-[16px] border border-white/[0.09] p-5 sm:p-6">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
+          <h3 class="min-w-0 font-display text-2xl font-medium leading-snug text-ink">
+            {{ entry.qualification }}
+          </h3>
+          @if (entry.graduationYear !== undefined) {
+            <p class="shrink-0 font-mono text-xs leading-relaxed text-primary-light sm:text-right">
+              <span class="block text-[10px] uppercase tracking-[2px] text-ink-mute">Graduated</span>
+              <span class="text-lg">{{ entry.graduationYear }}</span>
+            </p>
+          }
+        </div>
+        <p class="mt-3 text-base leading-relaxed text-ink">{{ entry.institution }}</p>
+        @if (entry.school) {
+          <p class="mt-1 text-sm leading-relaxed text-ink-mute">{{ entry.school }}</p>
+        }
+        <dl class="mt-4 flex flex-wrap gap-x-8 gap-y-3 border-t border-white/[0.09] pt-4">
+          <div class="min-w-0">
+            <dt class="font-mono text-[10px] uppercase tracking-[2px] text-ink-mute">Major</dt>
+            <dd class="mt-1 text-base leading-relaxed text-ink">{{ entry.major }}</dd>
+          </div>
+          @if (entry.gpa !== undefined) {
+            <div>
+              <dt class="font-mono text-[10px] uppercase tracking-[2px] text-ink-mute">GPA</dt>
+              <dd class="mt-1 text-base leading-relaxed text-primary-light">{{ entry.gpa }}</dd>
+            </div>
+          }
+        </dl>
+      </article>
+    }
+  </div>
+</div>

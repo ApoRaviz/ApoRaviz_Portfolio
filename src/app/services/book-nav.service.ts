@@ -20,6 +20,7 @@ export class BookNavService {
     ];
     if (this.data.quests().length) list.push({ id: 'quests', label: 'Quests' });
     list.push({ id: 'journey', label: 'Journey' });
+    if (this.data.education().length) list.push({ id: 'education', label: 'Education' });
     if (this.data.services().length) list.push({ id: 'services', label: 'Services' });
     if (this.data.visibleTestimonials().length) list.push({ id: 'voices', label: 'Voices' });
     list.push({ id: 'contact', label: 'Contact' });

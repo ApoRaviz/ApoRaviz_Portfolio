@@ -2,6 +2,7 @@ import { computed, Injectable, signal } from '@angular/core';
 import {
   BookContact,
   ContactInfo,
+  Education,
   Experience,
   FeatureCard,
   JourneyEntry,
@@ -240,6 +241,32 @@ export class PortfolioDataService {
   ]);
 
   // experiences ใช้ render timeline ถ้าเพิ่มประสบการณ์ใหม่ก็เติม object ใน array นี้ได้เลย
+  readonly education = signal<Education[]>([
+    {
+      id: 'bachelors',
+      qualification: 'Bachelor of Business Administration (B.B.A.)',
+      major: 'Business Computer',
+      institution: 'Sripatum University, Chonburi Campus',
+      school: 'School of Information Technology',
+      graduationYear: 2012,
+      gpa: 2.8,
+    },
+    {
+      id: 'higher-vocational',
+      qualification: 'Higher Vocational Certificate',
+      major: 'Information for Communication',
+      institution: 'Eastern Technological College (E.TECH)',
+      graduationYear: 2010,
+      gpa: 3.7,
+    },
+    {
+      id: 'vocational',
+      qualification: 'Vocational Certificate',
+      major: 'Business Computer',
+      institution: 'Eastern Technological College (E.TECH)',
+    },
+  ]);
+
   readonly experiences = signal<Experience[]>([
     {
       period: 'Nov 2023–Present',

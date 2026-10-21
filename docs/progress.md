@@ -1,5 +1,17 @@
 # Portfolio Progress
 
+## 21 ตุลาคม 2026 — Education
+
+- ทำบน branch `feat/education` จาก `main` (`b63e5e5`); ยังไม่ merge/push
+- เพิ่มบท Education หลัง Journey ก่อน Services ด้วย standalone `EducationComponent` และข้อมูลชนิด `Education` ใน `PortfolioDataService`
+- แสดง B.B.A. (2012, GPA 2.8), Higher Vocational Certificate (2010, GPA 3.7) และ Vocational Certificate เป็นภาษาอังกฤษ; ปวช. ไม่แสดงปีจบ/GPA หรือช่องข้อมูลว่าง
+- ใช้ธีมดำ–ส้มและฟอนต์เดิม; เชื่อมสารบัญหน้าปก เมนูเดสก์ท็อป แถบด้านข้าง ตัวเลือกมือถือ และปุ่มก่อนหน้า–ถัดไปผ่าน `BookNavService`; ซ่อนบทและเมนูเมื่อไม่มีข้อมูล
+- ใช้แนวทาง brainstorming, karpathy-guidelines, UI UX Pro Max และ angular-portfolio-mentor ตามแผนที่อนุมัติ; ไม่แก้ résumé หรือเพิ่ม dependency
+- ตรวจผ่าน: `npm run test:ci` 9/9, `npm run build` พร้อม SSR และ prerender 1 route, independent code review ไม่มีข้อแก้ไข
+- ตรวจหน้าปก/Education ที่ 375, 768, 1024 และ 1440px: ชื่อสถาบันตัดบรรทัดได้ ไม่มีเนื้อหาล้นแนวนอน เมนูไม่ชนกัน และเลื่อนอ่านการ์ดครบ; keyboard arrows/Enter, previous/next และ reduced motion ผ่าน
+- ภาพและสคริปต์ตรวจ browser อยู่ที่ `tmp/education-review/` (local artifacts, git-ignored); ภาพรวมเดสก์ท็อป `education-desktop.png`, มือถือ `education-375.png` และ `education-375-bottom.png`
+- เป็นข้อมูลเฉพาะ Portfolio ไม่มีความรู้ reusable ใหม่ที่ต้องเพิ่มใน Workspace Docs
+
 ## 7 ตุลาคม 2026 — ปรับรายการผลงาน
 
 - นำ MooPing Reward ออกจากข้อมูล project cards ตามคำขอ; Quests เรียงหมายเลขใหม่อัตโนมัติ

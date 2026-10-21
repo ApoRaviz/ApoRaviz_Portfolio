@@ -131,6 +131,9 @@
       <app-projects />
     }
     <app-experience />
+    @if (data.education().length) {
+      <app-education />
+    }
     @if (data.services().length) {
       <app-services-section />
     }

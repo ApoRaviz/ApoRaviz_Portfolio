@@ -41,6 +41,16 @@ export interface Experience {
   description: string;
 }
 
+export interface Education {
+  id: string;
+  qualification: string;
+  major: string;
+  institution: string;
+  school?: string;
+  graduationYear?: number;
+  gpa?: number;
+}
+
 export interface Testimonial {
   name: string;
   position: string;

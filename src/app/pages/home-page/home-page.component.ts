@@ -13,6 +13,7 @@ import { AboutComponent } from '../../components/about/about.component';
 import { SkillsComponent } from '../../components/skills/skills.component';
 import { ProjectsComponent } from '../../components/projects/projects.component';
 import { ExperienceComponent } from '../../components/experience/experience.component';
+import { EducationComponent } from '../../components/education/education.component';
 import { ServicesComponent } from '../../components/services/services.component';
 import { TestimonialsComponent } from '../../components/testimonials/testimonials.component';
 import { ContactComponent } from '../../components/contact/contact.component';
@@ -34,6 +35,7 @@ import { ContactComponent } from '../../components/contact/contact.component';
     SkillsComponent,
     ProjectsComponent,
     ExperienceComponent,
+    EducationComponent,
     ServicesComponent,
     TestimonialsComponent,
     ContactComponent,
