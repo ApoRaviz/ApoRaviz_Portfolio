@@ -2,7 +2,7 @@
 
 ## 21 ตุลาคม 2026 — Education
 
-- ทำบน branch `feat/education` จาก `main` (`b63e5e5`); ยังไม่ merge/push
+- ทำบน branch `feat/education` จาก `main` (`b63e5e5`); รวม commit `e1667e2` เข้า `main` แบบ fast-forward ตามคำขอเมื่อ 21 ตุลาคม 2026 และตรวจ test 9/9 กับ production build/prerender บน `main` ผ่านอีกครั้ง
 - เพิ่มบท Education หลัง Journey ก่อน Services ด้วย standalone `EducationComponent` และข้อมูลชนิด `Education` ใน `PortfolioDataService`
 - แสดง B.B.A. (2012, GPA 2.8), Higher Vocational Certificate (2010, GPA 3.7) และ Vocational Certificate เป็นภาษาอังกฤษ; ปวช. ไม่แสดงปีจบ/GPA หรือช่องข้อมูลว่าง
 - ใช้ธีมดำ–ส้มและฟอนต์เดิม; เชื่อมสารบัญหน้าปก เมนูเดสก์ท็อป แถบด้านข้าง ตัวเลือกมือถือ และปุ่มก่อนหน้า–ถัดไปผ่าน `BookNavService`; ซ่อนบทและเมนูเมื่อไม่มีข้อมูล
