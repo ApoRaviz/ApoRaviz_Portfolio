@@ -18,6 +18,7 @@ The source PNG already contains transparency, and the WebP exports preserve it. 
 
 ## Results
 
+- Commit `eee6c05` was merged into local `main` by fast-forward on 26 October 2026 after independent review found no actionable issues. Tests (9/9) and the production SSR/prerender build passed again on `main`. This integration has not been pushed.
 - WebP outputs: 640 × 852 (201,228 bytes) and 960 × 1278 (348,366 bytes), down from the supplied 20,999,152-byte PNG. The original art is not copied into the website.
 - `npm run test:ci`: 9/9 passing. `npm run build`: passing, including SSR bundles and one prerendered route.
 - Browser checks after integration: all four widths (375/768/1024/1440) load the poster within the viewport; all eight real chapter choices, next/previous controls, keyboard Enter, and the biography anchor work. The actual book folio reflects the selected chapter. Reduced motion is respected, and no new animation is added. Tests 9/9 and production build/prerender passed again.

@@ -8,7 +8,7 @@
 - ใช้ UI UX Pro Max, brainstorming, karpathy-guidelines และแนวทาง Portfolio เดิม; คงภาพเต็มและสีต้นฉบับ ไม่มี dependency ใหม่
 - ตรวจผ่าน: tests 9/9, production build + SSR/prerender 1 route; browser ที่ 375/768/1024/1440px ไม่มีเนื้อหาล้นแนวนอน ภาพโหลดครบ ลำดับเนื้อหาถูกต้อง รวม keyboard navigation และ reduced motion
 - [แผนและผลตรวจ](superpowers/plans/2026-10-26-profile-artwork.md); ภาพล่าสุด `integrated-desktop.png` และ `integrated-375.png` พร้อมผลตรวจอยู่ใน `tmp/profile-review/` (local artifacts); test 9/9, build/prerender ผ่านหลังรวม และตรวจเลือกครบทั้ง 8 บท ปุ่มก่อนหน้า–ถัดไป คีย์บอร์ด และลิงก์ Meet the person แล้ว
-- ผู้ใช้อนุมัติให้รวม `feat/profile-artwork` เข้า local `main` เมื่อ 26 ตุลาคม 2026; ไม่มีหัวข้อความรู้ reusable ใหม่ที่ต้องเพิ่มใน Workspace Docs
+- รวม commit `eee6c05` จาก `feat/profile-artwork` เข้า local `main` แบบ fast-forward ตามคำขอเมื่อ 26 ตุลาคม 2026; code review ไม่พบประเด็นที่ต้องแก้ และทดสอบบน `main` ผ่าน 9/9 พร้อม production build + SSR/prerender 1 route; ยังไม่ได้ push งานชุดนี้ ไม่มีหัวข้อความรู้ reusable ใหม่ที่ต้องเพิ่มใน Workspace Docs
 
 ## 21 ตุลาคม 2026 — Education
 
