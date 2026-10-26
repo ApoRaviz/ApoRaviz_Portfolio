@@ -361,6 +361,19 @@ export class PortfolioDataService {
     sub: "I enjoy building web apps, dashboards and internal tools — and I keep learning how AI can make tomorrow's workflows smarter.",
   });
 
+  readonly profileArtwork = signal({
+    wordmarkTop: 'APO',
+    wordmarkBottom: 'RAVIZ',
+    eyebrow: 'GAMER / BUILDER / LEARNER',
+    roleLine: 'Angular developer · AI curious',
+    scrollLabel: 'Meet the person',
+    src: 'images/profile-warrior-960.webp',
+    srcset: 'images/profile-warrior-640.webp 640w, images/profile-warrior-960.webp 960w',
+    width: 960,
+    height: 1278,
+    alt: 'Silver-haired fantasy warrior in black and white armor holding an ornate axe.',
+  });
+
   // traits = การ์ด Margin Notes แปลงจาก features เดิม (คง content เดิม เพิ่มแค่ป้าย NOTE)
   readonly traits = computed<Trait[]>(() =>
     this.features().map((feature, index) => ({

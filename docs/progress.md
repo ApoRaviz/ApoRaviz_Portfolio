@@ -1,5 +1,15 @@
 # Portfolio Progress
 
+## 26 ตุลาคม 2026 — ทดลองภาพประกอบใน Profile
+
+- แก้ preview ที่เปิด `localhost:4200` แล้วถูก Angular SSR ปฏิเสธ: เพิ่ม `serve.options.allowedHosts` เฉพาะ `localhost` และ `127.0.0.1` ใน `angular.json` แล้ว restart dev server; ตรวจ HTTP จริงผ่านทั้งสองชื่อที่พอร์ต 4200/4201 และ host ที่ไม่อยู่ในรายการยังถูกปฏิเสธ (403)
+- Branch `feat/profile-artwork`: รวมโปสเตอร์ที่ผู้ใช้เลือกเข้า AboutComponent ในเว็บหลักแล้ว — APO/RAVIZ ซ้อนหลังตัวละครเต็มตัว โดย RAVIZ มีขอบส้มสว่าง 2px และสีด้านใน 22%; ไม่มีกรอบหรือพื้นหลังภาพ ประวัติและ Margin Notes เดิมอยู่ด้านล่าง
+- เก็บข้อมูลภาพ/alt ใน `PortfolioDataService`; ใช้ WebP 640px (201 KB) และ 960px (348 KB), responsive sources, lazy loading และกำหนดขนาดภาพไว้ล่วงหน้า; ยืนยันว่าต้นฉบับ PNG และ WebP โปร่งใสอยู่แล้ว จึงแก้เฉพาะพื้นหลัง/กรอบใน CSS โดยไม่ใช้ภาพที่สร้างใหม่
+- ใช้ UI UX Pro Max, brainstorming, karpathy-guidelines และแนวทาง Portfolio เดิม; คงภาพเต็มและสีต้นฉบับ ไม่มี dependency ใหม่
+- ตรวจผ่าน: tests 9/9, production build + SSR/prerender 1 route; browser ที่ 375/768/1024/1440px ไม่มีเนื้อหาล้นแนวนอน ภาพโหลดครบ ลำดับเนื้อหาถูกต้อง รวม keyboard navigation และ reduced motion
+- [แผนและผลตรวจ](superpowers/plans/2026-10-26-profile-artwork.md); ภาพล่าสุด `integrated-desktop.png` และ `integrated-375.png` พร้อมผลตรวจอยู่ใน `tmp/profile-review/` (local artifacts); test 9/9, build/prerender ผ่านหลังรวม และตรวจเลือกครบทั้ง 8 บท ปุ่มก่อนหน้า–ถัดไป คีย์บอร์ด และลิงก์ Meet the person แล้ว
+- ผู้ใช้อนุมัติให้รวม `feat/profile-artwork` เข้า local `main` เมื่อ 26 ตุลาคม 2026; ไม่มีหัวข้อความรู้ reusable ใหม่ที่ต้องเพิ่มใน Workspace Docs
+
 ## 21 ตุลาคม 2026 — Education
 
 - ทำบน branch `feat/education` จาก `main` (`b63e5e5`); รวม commit `e1667e2` เข้า `main` แบบ fast-forward ตามคำขอเมื่อ 21 ตุลาคม 2026 และตรวจ test 9/9 กับ production build/prerender บน `main` ผ่านอีกครั้ง

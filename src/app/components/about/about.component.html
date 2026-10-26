@@ -7,16 +7,45 @@
     <span class="h-px flex-1 bg-[linear-gradient(90deg,rgba(232,106,28,0.4),transparent)]"></span>
     <span class="font-mono text-[11px] text-ink-faint">{{ data.profileCopy().chapterTag }}</span>
   </div>
-  <h2
-    appReveal="60"
-    class="chapter-heading mb-[34px] font-display text-[clamp(34px,5.5vw,60px)] font-normal tracking-[-1px] text-ink"
-  >
-    {{ data.profileCopy().heading }}
-    <span class="italic text-primary-light">{{ data.profileCopy().headingEmphasis }}</span>
-  </h2>
+  <!-- จัดชื่อและตัวละครเป็นโปสเตอร์เดียวกัน ส่วนชื่อขนาดใหญ่เป็นเพียงองค์ประกอบตกแต่ง -->
+  <div class="profile-poster">
+    <div class="poster-wordmark" aria-hidden="true">
+      <span>{{ data.profileArtwork().wordmarkTop }}</span>
+      <span class="poster-wordmark-outline">{{ data.profileArtwork().wordmarkBottom }}</span>
+    </div>
+    <div class="poster-cut" aria-hidden="true"></div>
+    <img
+      [src]="data.profileArtwork().src"
+      [srcset]="data.profileArtwork().srcset"
+      sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 950px) 58vw, (max-width: 1200px) 52vw, 640px"
+      [width]="data.profileArtwork().width"
+      [height]="data.profileArtwork().height"
+      [alt]="data.profileArtwork().alt"
+      loading="lazy"
+      decoding="async"
+      class="poster-character"
+    />
+    <div class="poster-intro">
+      <p class="mb-4 font-mono text-[10px] tracking-[2px] text-ink-mute">
+        {{ data.profileArtwork().eyebrow }}
+      </p>
+      <h2 class="poster-heading">
+        {{ data.profileCopy().heading }}
+        <span class="block italic text-primary-light">{{ data.profileCopy().headingEmphasis }}</span>
+      </h2>
+      <p class="mt-5 text-[13px] text-ink-mute">{{ data.profile().name }} · {{ data.cover().alias }}</p>
+    </div>
+  </div>
 
-  <div class="grid items-start gap-[30px] md:grid-cols-[1.05fr_0.95fr]">
-    <div appReveal="120">
+  <div class="poster-strip">
+    <span>{{ data.profileArtwork().roleLine }}</span>
+    <a href="#profile-bio" class="shrink-0 py-2 hover:text-primary-light">
+      {{ data.profileArtwork().scrollLabel }} <span aria-hidden="true" class="ml-2 text-xl text-primary">↓</span>
+    </a>
+  </div>
+
+  <div id="profile-bio" tabindex="-1" class="mt-10 grid scroll-mt-28 items-start gap-8 md:mt-14 md:grid-cols-[1.05fr_0.95fr] lg:gap-12">
+    <div appReveal="120" class="min-w-0">
       <p class="dropcap mb-[18px] font-display text-[19px] leading-[1.7] text-ink-soft">
         {{ data.profileCopy().bio }}
       </p>
@@ -45,15 +74,15 @@
       </div>
     </div>
 
-    <div appReveal="180">
-      <div class="mb-[14px] font-mono text-[11px] uppercase tracking-[2px] text-ink-faint">
+    <div appReveal="180" class="min-w-0">
+      <h3 class="mb-[14px] font-mono text-[11px] font-normal uppercase tracking-[2px] text-ink-mute">
         Margin Notes
-      </div>
-      <div class="grid grid-cols-2 gap-[13px] max-md:grid-cols-1">
+      </h3>
+      <div class="grid gap-[13px] sm:grid-cols-2 md:grid-cols-1 xl:grid-cols-2">
         @for (trait of data.traits(); track trait.title) {
           <div
             appTilt
-            class="rounded-lg border border-primary/[0.12] book-panel p-5 transition-[transform,border-color] duration-300"
+            class="book-panel rounded-lg border border-primary/[0.12] p-5 transition-[transform,border-color] duration-300"
           >
             <span class="font-mono text-[10px] tracking-[1px] text-primary">{{ trait.tag }}</span>
             <div class="my-[7px] mb-[5px] font-display text-lg font-medium text-ink">
