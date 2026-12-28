@@ -62,3 +62,7 @@ ApoRaviz_Mooping        = app project, paused for now
 ```
 
 ถ้า Portfolio ทำให้เจอคำศัพท์หรือ pattern ใหม่ ให้สรุปกลับไปที่ `ApoRaviz_Workspace_Docs` ก่อน ไม่สร้างบทเรียนแยกใน repo นี้
+
+## รับช่วงงาน
+
+อ่าน [คู่มือรับช่วง](docs/HANDOFF.md) เพื่อตรวจฐานโค้ดและสิ่งที่ต้องทดสอบก่อนทำต่อ
