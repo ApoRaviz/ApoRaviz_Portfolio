@@ -109,12 +109,9 @@ npm run build:dev
 ```bash
 git status --short
 git diff --check
-git add .
-git commit -m "Describe the change"
-git push origin main
 ```
 
-`git diff --check` ใช้ตรวจ whitespace error ก่อน commit
+`git diff --check` ตรวจช่องว่างผิดรูปแบบ ตรวจไฟล์ที่เปลี่ยนทีละรายการก่อนเลือกไฟล์เพื่อ commit เฉพาะเมื่อได้รับคำสั่ง การ push เข้า `main` มีผลเผยแพร่เว็บไซต์
 
 ## Utility
 
@@ -131,14 +128,7 @@ kill <pid>
 
 ## CI/CD
 
-GitHub Actions ใช้ pattern:
-
-```text
-npm ci
-npm run test:ci
-npm run build
-deploy to GitHub Pages
-```
+[CI และ Pages](architecture.md#cicd-flow) ทำงานแยกกัน ตรวจผลการทดสอบและการเผยแพร่ทั้งสองงานเมื่อได้รับคำสั่งให้เผยแพร่
 
 Build สำหรับ GitHub Pages ต้องตั้ง base path:
 
@@ -158,9 +148,9 @@ gh run watch
 
 ## Manual UI Check
 
-หลังแก้ `ThemeService`, `NavbarComponent`, route, หรือ section navigation ให้เปิด dev server แล้วลอง:
+เมื่อแก้ [การนำทางในเล่ม](architecture.md#ui-state-flow) ให้รัน `npm run test:ci` แล้วเปิดเว็บในเครื่องเพื่อตรวจพฤติกรรมจริง
 
-- คลิกเมนูที่อยู่ไกล เช่น `Quests` หรือ `Contact`
-- active underline ต้องไม่แว๊บผ่าน section กลางทาง
-- mobile menu ต้องปิดหลังเลือก section
-- กด `Learn Docs` แล้วต้องเปิด `ApoRaviz_Workspace_Docs` ใน tab ใหม่
+1. บนจอใหญ่ เลือก Quests จากหน้าปก เมนูด้านบน และแถบด้านข้าง เมื่อเลื่อนเสร็จทั้งสามทางต้องพาไปการ์ดผลงานเดียวกัน ตรวจ `Open Live` และ `GitHub` ว่าชี้ไปยังเว็บและคลังโค้ดของผลงานนั้น เปิดแท็บใหม่อย่างปลอดภัย และตรวจ `Resume` ที่ส่วนหัวว่าชี้ไปยังไฟล์ PDF
+2. บนมือถือ ใช้ `Choose chapter` เลือก Journey แล้วกดก่อนหน้าและถัดไป เลื่อนเองในบทยาว ตรวจว่าชื่อบทตรงกับเนื้อหา ปุ่มก่อนหน้าที่ Cover และปุ่มถัดไปที่ Contact ต้องปิดใช้งาน
+3. ลอง Tab ไปยัง `Skip to content` แล้วกด Enter ลองปุ่มลูกศรและ Page Up / Page Down นอกช่องกรอกข้อมูล เมื่ออยู่ในแบบฟอร์มหรือรายการเลือก ปุ่มเหล่านี้ต้องไม่สั่งพลิกหน้า ลองเปิดโหมดลดการเคลื่อนไหวแล้วโหลดใหม่ ต้องอ่านทุกบทได้โดยไม่มีเอฟเฟกต์พลิกหน้า
+4. [ชุดทดสอบ](../src/app/app.spec.ts) มีตัวอย่าง Education ทั้งแบบมีข้อมูลและว่าง เมื่อเปลี่ยนบทที่ซ่อนได้ ให้ตรวจทั้งสองกรณีด้วยข้อมูลทดสอบ ตรวจสารบัญ เมนู ตัวเลือกมือถือ จำนวน `[data-section]` และเลขบทถัดไปให้ตรงกัน ห้ามแก้ข้อมูลที่เผยแพร่เพื่อจำลองการทดสอบ

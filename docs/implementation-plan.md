@@ -1,6 +1,6 @@
 # Portfolio Implementation Plan
 
-ไฟล์นี้เป็น roadmap ใหญ่ของ `ApoRaviz_Portfolio`
+แผนระยะยาวของ `ApoRaviz_Portfolio` รายการที่ทำเสร็จแล้วบันทึกสภาพ ณ เวลานั้น ก่อนเริ่มงานให้ตรวจ [คู่มือรับช่วง](HANDOFF.md) และ [โครงสร้างปัจจุบัน](architecture.md) โดยเฉพาะเมนูและฟอนต์
 
 ใช้คู่กับ:
 
@@ -14,7 +14,7 @@
 - ใช้ [กฎโครงการ](../AGENTS.md) ตรวจเนื้อหาเดิมและตัดสินใจก่อนบันทึกความรู้ใน WorkDocs
 - ข้อมูล project card ควรแก้ผ่าน `PortfolioDataService` ไม่ hardcode ใน HTML
 - `public/resume.pdf` และ `public/resume.png` คือ source of truth สำหรับข้อมูลอาชีพ
-- Hero/profile role ไม่จำเป็นต้องใช้คำว่า `Senior` หรือ `expert` ถ้าเจ้าของเว็บไม่อยากสื่อแบบนั้น แต่ `Build Journey` ใช้ตำแหน่งจริงตาม resume ได้
+- Hero/profile role ไม่จำเป็นต้องใช้คำว่า `Senior` หรือ `expert` ถ้าเจ้าของเว็บไม่อยากสื่อแบบนั้น แต่ `Journey` ใช้ตำแหน่งจริงตาม resume ได้
 - โทนหน้าเว็บควร friendly, playful, learner, gamer-minded และเป็นกันเอง โดยให้ผลงานกับ Journey เล่าความสามารถแทนคำโอ้อวด
 - Angular app ของ ApoRaviz ใช้ Tailwind CSS เป็น default styling system
 - โค้ดใหม่ควรมี comment ภาษาไทยเฉพาะจุดที่สอน intent, state, SSR guard หรือ UX decision สำคัญ
@@ -58,7 +58,6 @@
 
 - [x] 3.1 เพิ่ม project screenshot หรือ visual preview
 - [x] 3.2 ปรับ project descriptions ให้เล่า value มากกว่า tech stack
-- [ ] 3.3 เพิ่ม case study link ของ `ApoRaviz_Mooping` เมื่อ project กลับมาทำต่อ
 - [x] 3.4 ตรวจ SEO title/description/Open Graph ขั้นแรก
 - [ ] 3.5 สร้าง Open Graph image จริงสำหรับ Portfolio เช่น `portfolio-og.png`
 - [x] 3.6 ปรับ `Tool Loadout` ให้ยึดจาก `public/resume.png`
@@ -67,7 +66,6 @@
 
 ## Step 4 - Portfolio As Hub
 
-- [x] 4.1 เพิ่ม `ApoRaviz_Mooping` เป็น project card
 - [x] 4.2 เพิ่ม `ApoRaviz_Workspace_Docs` เป็น project card
 - [x] 4.3 เชื่อม live URL และ GitHub URL จริงของทุก project ที่แสดงบนหน้าเว็บ
 - [ ] 4.4 เพิ่ม `Split Order TXT Tool` เป็น selected/internal tool เมื่อพร้อมโชว์
@@ -79,7 +77,7 @@
 - [x] 5.1 เพิ่ม `docs/learning-resume.md` สำหรับโหมดเรียน resume/SEO/Open Graph
 - [x] 5.2 เพิ่มบทเรียน Angular config files ใน `_docs/angular`
 - [ ] 5.3 บทเรียน reusable จาก Portfolio ให้ซึมเข้าหน้า topic ใน `ApoRaviz_Workspace_Docs` (ไม่ใช้ `projects/` แล้ว); case study สำหรับโชว์เก็บใน Portfolio เอง
-- [ ] 5.4 เพิ่ม Git concepts ที่เจอระหว่าง commit/push ใน `ApoRaviz_Workspace_Docs`
+- [ ] 5.4 ตรวจบท Git ใน WorkDocs ตามกฎโครงการเมื่อพบความรู้ที่ใช้ซ้ำได้
 
 ## Step 6 - Portfolio 2026 Content System
 
@@ -102,7 +100,6 @@
 ## Step 8 - Case Study System
 
 - [ ] 8.1 วาง format case study สั้นสำหรับ Portfolio: `Problem -> Constraint -> My Role -> Approach -> Result -> Link`
-- [ ] 8.2 ทำ case study summary สำหรับ `MooPing Reward`
 - [ ] 8.3 ทำ case study summary สำหรับ `Split Order TXT Tool`
 - [ ] 8.4 ทำ case study summary สำหรับ `ApoRaviz Workspace Docs`
 - [ ] 8.5 ทำ case study summary สำหรับ `Confidential Enterprise Work`
@@ -114,7 +111,7 @@
 - [ ] 9.2 อัปเดต `og:image` และ `twitter:image`
 - [ ] 9.3 ตรวจ social preview ใน LINE หลัง deploy
 - [ ] 9.4 ทำ ATS/plain resume version แยกจาก resume Canva/PDF สวย
-- [ ] 9.5 ตรวจ `Download Resume`, `Preview Resume`, GitHub, email, phone และ portfolio URL
+- [ ] 9.5 ตรวจ ลิงก์ `Resume`, GitHub, email, phone และ portfolio URL
 - [ ] 9.6 ตรวจ copy หน้าแรกให้ตอบได้เร็วว่า ApoRaviz คือใคร ทำอะไร และมีหลักฐานอะไร
 
 ## Step 10 - Quality, Accessibility, Performance, Security
@@ -152,7 +149,7 @@
 - [ ] 13.6 guard `localStorage`, `window`, และ browser-only API ด้วย SSR-safe pattern
 - [ ] 13.7 แปลเฉพาะ key sections ก่อน: Hero, About, Enterprise Experience, Projects, Resume CTA, Contact
 - [ ] 13.8 ยังไม่ติดตั้ง i18n library จนกว่าจะมีเหตุผลชัด เช่น content เยอะ, routing หลายภาษา, หรือ translation workflow ซับซ้อน
-- [ ] 13.9 ก่อนติดตั้ง package ใด ๆ ให้ AI สอนก่อนว่า package นั้นแก้ปัญหาอะไร ใช้คำสั่งอะไร เพิ่มไฟล์อะไร และมี trade-off อะไร
+- [ ] 13.9 ก่อนติดตั้ง package ใด ๆ ให้อธิบายว่า package นั้นแก้ปัญหาอะไร ใช้คำสั่งอะไร เพิ่มไฟล์อะไร และมี trade-off อะไร
 - [ ] 13.10 ถ้าเกิดบทเรียน reusable เรื่อง Angular i18n/localization ให้ย้ายไปเก็บใน `ApoRaviz_Workspace_Docs`
 
 ## Step 14 - Personal Data And Public Security
@@ -161,13 +158,13 @@
 - [ ] 14.2 `Public` คือข้อมูลที่พร้อมให้คนทั่วไปเห็น เช่น ชื่อที่ใช้สมัครงาน, role, public GitHub, portfolio URL, project summary
 - [ ] 14.3 `Redacted` คือข้อมูลที่เล่าได้แต่ต้องปิดรายละเอียด เช่น WMS/TMS/ERP, company project, workflow, result, screenshot mockup
 - [ ] 14.4 `Private` คือข้อมูลห้ามขึ้นเว็บ/GitHub เช่น เลขบัตร, ที่อยู่บ้าน, เงินเดือน, contract, source code บริษัท, customer data, order data, internal endpoint, credential
-- [ ] 14.5 ตรวจ `public/resume.pdf` และ `public/Resume.png` ว่าไม่มีข้อมูลส่วนตัวเกินจำเป็น และไม่มี metadata ที่ไม่ควรเผยแพร่
+- [ ] 14.5 ตรวจ `public/resume.pdf` และ `public/resume.png` ว่าไม่มีข้อมูลส่วนตัวเกินจำเป็น และไม่มี metadata ที่ไม่ควรเผยแพร่
 - [ ] 14.6 ใช้อีเมล/ช่องทางติดต่อที่ตั้งใจให้ public เท่านั้น ถ้าเบอร์โทรอยู่ใน resume ให้ตัดสินใจอีกครั้งว่าพร้อมให้ search engine index หรือไม่
 - [ ] 14.7 ไม่ใส่ screenshot จากระบบบริษัทจริง ถ้าต้องมีภาพให้ทำ mock UI หรือใช้ข้อมูลจำลอง
 - [ ] 14.8 ไม่ใส่ schema, table name ภายใน, API path ภายใน, hostname, IP, VPN, warehouse code, customer name, barcode, tracking number, หรือ order number จริง
 - [ ] 14.9 ตรวจ GitHub ก่อน deploy ว่าไม่มี `.env`, token, secret, private key, service account, หรือไฟล์ internal
 - [ ] 14.10 ถ้ามี external links ที่เปิดแท็บใหม่ ให้ใช้ `rel="noopener noreferrer"`
-- [ ] 14.11 ถ้ามี contact form ในอนาคต ต้องมี validation, spam protection, rate limit, error handling, และ data retention plan ก่อนใช้งานจริง
+- [ ] 14.11 ถ้าเปลี่ยนฟอร์มจาก `mailto:` ไปใช้ระบบรับข้อความ ต้องมี validation, spam protection, rate limit, error handling, และ data retention plan ก่อนใช้งานจริง
 - [ ] 14.12 ถ้ามี analytics/tracking ในอนาคต ต้องระบุว่ามีการเก็บข้อมูลอะไร และจำเป็นจริงไหม
 - [ ] 14.13 ถ้าทำ private/admin/SSO ห้ามเก็บ secret ใน frontend และต้องแยก config ที่ public ได้ออกจาก secret ที่ต้องอยู่ backend เท่านั้น
 - [ ] 14.14 ถ้าเกิดบทเรียน reusable เรื่อง frontend security/privacy ให้ย้ายไปเก็บใน `ApoRaviz_Workspace_Docs`

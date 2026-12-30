@@ -24,7 +24,7 @@
 
 ## 7 ตุลาคม 2026 — ปรับรายการผลงาน
 
-- นำ MooPing Reward ออกจากข้อมูล project cards ตามคำขอ; Quests เรียงหมายเลขใหม่อัตโนมัติ
+- นำการ์ดผลงานที่เลิกแสดงออกตามคำขอแล้ว Quests เรียงหมายเลขใหม่อัตโนมัติ
 - ปรับ Quests เป็นการ์ดเต็มแถวสำหรับผลงานปัจจุบัน: ภาพซ้าย/รายละเอียดขวาบนจอใหญ่ และเรียงแนวตั้งบนมือถือ; ทบทวน layout เมื่อมีผลงานเพิ่ม
 - เป็นการปรับเนื้อหาเฉพาะ Portfolio ไม่มีความรู้ reusable ใหม่ที่ต้องเพิ่มใน Workspace Docs
 
@@ -73,7 +73,6 @@
 - [x] ย้าย project skill ไปที่ `.codex/skills/angular-portfolio-mentor/SKILL.md`
 - [x] ลบ generic UI skill copy ที่ซ้ำกับกติกากลาง
 - [x] ลบ prompt/spec เก่าเพื่อไม่ให้สับสนกับ frontend baseline ปัจจุบัน
-- [x] เพิ่ม `ApoRaviz_Mooping` เป็น project card ใน portfolio
 - [x] เพิ่ม `ApoRaviz_Workspace_Docs` เป็น project card ใน portfolio
 - [x] ปรับ Quest section ให้ยังคงตัวตนแบบเกม แต่สื่อชัดขึ้นว่าเป็นผลงานจริง พร้อมแก้ live/GitHub link
 - [x] เพิ่ม screenshot preview ให้ Quest Board และซ่อน Portfolio self-card ไม่ให้ซ้ำกับเว็บปัจจุบัน

@@ -4,8 +4,8 @@ import { PortfolioDataService } from './portfolio-data.service';
 /**
  * BookNavService = สถานะ + API การนำทางของ "หนังสือ" ที่แชร์ระหว่าง container (chrome) กับแต่ละบท
  *
- * - chapters: รายการบทที่มีเนื้อหาจริง (Quests/Voices ถูกตัดออกอัตโนมัติถ้าไม่มีข้อมูล)
- * - active: บทที่กำลังอ่าน (container อัปเดตจาก IntersectionObserver, chrome อ่านไปไฮไลต์)
+ * - chapters: ลำดับบทในเล่ม ซ่อน Quests, Education, Services และ Voices เมื่อไม่มีข้อมูลให้แสดง
+ * - active: HomePageComponent อัปเดตเมื่อเปลี่ยนบท เลื่อน หรือปรับขนาดหน้าต่าง เมนูอ่านค่าเพื่อบอกบทปัจจุบัน
  * - go()/turn(): บท/chrome เรียกเพื่อสั่งเปลี่ยนหน้า โดยงานแตะ DOM จริงอยู่ที่ container ผ่าน attachNavigator()
  */
 @Injectable({ providedIn: 'root' })

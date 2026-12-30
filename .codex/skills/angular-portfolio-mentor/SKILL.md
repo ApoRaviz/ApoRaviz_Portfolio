@@ -19,7 +19,7 @@ Review the affected files, data ownership, semantics, accessibility and SSR safe
 - Use `inject()` for dependency injection.
 - Use Angular control flow syntax: `@if`, `@for`, `@switch`.
 - Avoid NgModules and legacy `*ngIf` / `*ngFor`.
-- Wrap browser-only APIs with `isPlatformBrowser()` before using `window`, `document`, `IntersectionObserver`, timers that depend on DOM state, or scroll APIs.
+- Run DOM setup in `afterNextRender()` as the book does. Guard any browser APIs reachable during SSR, clean up listeners and observers on destroy, and respect reduced motion.
 
 ## Commenting Style
 
@@ -38,7 +38,7 @@ Avoid comments that merely repeat the code, such as "set text color to white" fo
 ## HTML Semantics Rule
 
 - Use `<main>` once for the primary page content.
-- Use `<section>` for major portfolio sections with IDs used by navigation: `home`, `about`, `skills`, `projects`, `services`, `experience`, `testimonials`, `contact`.
+- Keep one `[data-section]` host per rendered chapter inside `main#book-content`. Match its order and visibility to `BookNavService.chapters()`. Chapter keys are logical IDs, not required HTML fragment IDs. See [chapter mapping](../../../docs/architecture.md#ui-state-flow).
 - Use `<nav>` for navigation links.
 - Use `<header>` only for page or section introductions.
 - Use `<article>` for repeatable self-contained items such as project cards, service cards, experience entries, and testimonials when they can stand alone.
@@ -54,16 +54,16 @@ When using a `div` in HTML, add a nearby Thai comment if the reason is not obvio
 1. Read the current files before editing.
 2. Keep edits scoped to the portfolio request.
 3. Preserve Angular standalone file naming from the scaffold (`app.ts`, `app.html`, `app.css`) unless there is a strong reason to rename.
-4. Put reusable portfolio data in `PortfolioDataService`.
-5. Put global scroll/theme state in `ThemeService`.
-6. Build each section as a standalone component.
+4. Put reusable content and visibility filters in `PortfolioDataService`. Keep chapter-local state in its standalone component (e.g. `SkillsComponent.activeCat`).
+5. Use `BookNavService` for the chapter list, active index and `go()` / `turn()` requests. Use `indexOf()` for named destinations and check optional chapters exist first. Avoid fixed chapter numbers or a parallel menu.
+6. `HomePageComponent` registers `turnTo()` via `attachNavigator()`, owns scrolling, keyboard handling and the page-turn effect, and updates the active index on scroll and resize. Keep DOM work here or in the responsible component/directive.
 7. After application edits, run build (select Node via `nvm use` first):
 
 ```bash
 npm run build
 ```
 
-8. If UI changed significantly, run the dev server and verify in the browser.
+8. For chapter or navigation edits, run `npm run test:ci` and follow [Manual UI Check](../../../docs/commands.md#manual-ui-check), including populated and empty optional chapters. Verify other UI changes in the browser as appropriate.
 
 ## Before handoff
 
@@ -71,7 +71,7 @@ Apply `../ApoRaviz_Workspace_Docs/AI_UPDATE_RULE.md#knowledge-check` for each ta
 
 ## Design Direction
 
-- Dark premium portfolio with near-black background, restrained glassmorphism, and orange accent `#FF6B00`.
+- Follow the [ApoRaviz Book design](../../../docs/design-direction.md#visual-mood). Keep the warm dark background, orange accents and book typography defined in [src/styles.css](../../../src/styles.css).
 - Keep layouts polished and readable on mobile and desktop.
 - Do not create a marketing landing page before the actual portfolio experience.
 - Avoid decorative blobs/orbs and one-note palettes.

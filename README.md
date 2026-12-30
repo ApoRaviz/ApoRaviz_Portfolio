@@ -1,6 +1,6 @@
 # ApoRaviz Portfolio
 
-`ApoRaviz_Portfolio` คือเว็บ profile และ showcase หลักของ ApoRaviz ใช้เล่าตัวตน ประสบการณ์ skill/loadout ผลงานจริง และ link ไปยังโปรเจกต์ลูก เช่น `ApoRaviz_Workspace_Docs` และ `ApoRaviz_Mooping`
+`ApoRaviz_Portfolio` คือเว็บแนะนำตัวและแสดงผลงานของ ApoRaviz ในรูปแบบหนังสือ [ApoRaviz Book](docs/architecture.md#ui-state-flow) เลือกบท Quests เพื่อดูผลงานและเปิดเว็บไซต์หรือคลังโค้ดของแต่ละรายการ
 
 อ่าน [กฎโครงการ](AGENTS.md) และ [คู่มือรับช่วง](docs/HANDOFF.md) ก่อนทำงาน บทเรียนทั่วไปอยู่ตามหัวข้อใน WorkDocs
 
@@ -8,7 +8,7 @@
 
 - แสดง profile ของ Tanonchai Promsiri / ApoRaviz
 - เป็น hub สำหรับ link ไปยัง live demo และ GitHub repo ของโปรเจกต์ลูก
-- สื่อ identity แบบ gamer-minded developer ด้วย dark/orange RPG profile direction
+- เล่าบุคลิกนักพัฒนาที่ชอบเล่นเกมผ่านบทต่าง ๆ ในเล่ม ใช้พื้นสีเข้มและสีส้มอุ่นตาม [แนวทางภาพ](docs/design-direction.md)
 - เก็บข้อมูลหลัก เช่น profile, projects, skills, experience และ contact ไว้ใน `PortfolioDataService`
 - แสดง `ApoRaviz_Workspace_Docs` เป็นผลงานและเป็น learning hub กลาง
 
@@ -58,7 +58,6 @@ npm run build
 ```text
 ApoRaviz_Portfolio      = profile, showcase, job/profile site, project links
 ApoRaviz_Workspace_Docs = central Thai learning docs, rules, Angular/Tailwind lessons
-ApoRaviz_Mooping        = app project, paused for now
 ```
 
 ก่อนส่งงานให้ AI ตรวจความรู้ตาม [กฎโครงการ](AGENTS.md) และใช้ลิงก์บทเดิมหากครอบคลุมแล้ว

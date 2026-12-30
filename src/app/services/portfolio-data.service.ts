@@ -21,8 +21,7 @@ import {
   providedIn: 'root',
 })
 export class PortfolioDataService {
-  // signal เก็บข้อมูลแบบ reactive: component อ่านด้วย navLinks() และ Angular จะ track การเปลี่ยนแปลงให้
-  // navLinks ใช้สร้างเมนูและใช้เป็น source เดียวกันสำหรับ scroll spy เพื่อลดข้อมูลซ้ำ
+  // รายการลิงก์จากเมนูเดิม เมนูและลำดับบทของเล่มปัจจุบันใช้ BookNavService.chapters()
   readonly navLinks = signal<NavLink[]>([
     { id: 'home', label: 'Home' },
     { id: 'about', label: 'Profile' },

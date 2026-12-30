@@ -247,7 +247,6 @@ Result:
 ```
 
 - [ ] 14.1 วาง format case study: `Problem -> Constraint -> My Role -> Approach -> Result -> Link`
-- [ ] 14.2 แตก case study สำหรับ `MooPing Reward`
 - [ ] 14.3 แตก case study สำหรับ `Split Order TXT Tool`
 - [ ] 14.4 แตก case study สำหรับ `ApoRaviz Workspace Docs`
 - [ ] 14.5 แตก case study สำหรับ `Confidential WMS/TMS/ERP`

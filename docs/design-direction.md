@@ -34,7 +34,7 @@ Gamer-minded developer profile
 
 เว็บนี้มี 2 โหมดที่ต้องอยู่ด้วยกันให้พอดี:
 
-- `Build Journey` ใช้ข้อมูลตามหน้างานจริง เช่น company, job title, period, WMS/TMS/ERP, reports, integration และ workflow ที่เคยทำ
+- `Journey` ใช้ข้อมูลตามหน้างานจริง เช่น company, job title, period, WMS/TMS/ERP, reports, integration และ workflow ที่เคยทำ
 - Hero, About, Loadout และ copy ทั่วไปใช้โทน friendly, playful, learner, gamer-minded และเป็นกันเอง
 
 หลักคิด:
@@ -82,72 +82,21 @@ Gamer-minded developer profile
 
 ## Visual Mood
 
-แนวภาพรวม:
-
-- Dark RPG dashboard
-- Friendly game UI
-- Slight HUD feeling
-- Orange accent from ApoRaviz logo
-- Steel/armor neutral colors
-- Small crimson accent for axe/energy feel
-- No heavy cyberpunk neon overload
-- No power bars or skill level meters
+ApoRaviz Book เล่าเรื่องเหมือนเปิดหนังสือทีละบท ผสมบุคลิกคนเล่นเกมผ่านชื่อ Loadout และ Quests ให้ภาพและการเคลื่อนไหวช่วยนำสายตา หลีกเลี่ยงแถบวัดระดับทักษะและเอฟเฟกต์ที่บังข้อความ
 
 ## Color Palette
 
-ถ้าใช้ดำ + ส้มเป็นหลัก ไม่ควรเติมสีเยอะเกินไป เพราะจะเสีย brand mood ได้ง่าย
+ยึดค่า `@theme` ใน [src/styles.css](../src/styles.css) เมื่อต้องใช้สีและตัวอักษร
 
-Palette ที่เหมาะ:
+- พื้นเล่มใช้ `--color-dark` การ์ดและเส้นขอบใช้ `--color-dark-card` และ `--color-dark-border`
+- สีส้มอุ่นสำหรับปุ่มและจุดเน้นใช้ `--color-primary` กับ `--color-primary-light` ข้อความใช้กลุ่ม `--color-ink` ตรวจให้อ่านชัดบนพื้นหลังจริง
+- หัวเรื่องใช้ `--font-display` เนื้อหาใช้ `--font-body` ส่วนเลขบทและป้ายสั้นใช้ `--font-mono`
 
-| Role | Color | ใช้ทำอะไร |
-|---|---|---|
-| Base black | `#0A0A0A` | พื้นหลังหลัก |
-| Card black | `#111111` | การ์ด / panel |
-| Border steel | `#2A2A2A` | เส้นขอบ / HUD frame |
-| Apo orange | `#FF6B00` | CTA / active / highlight |
-| Ember red | `#B91C1C` | axe energy / danger accent / fantasy detail |
-| Soft green | `#22C55E` | available / success state |
-| Warm text | `#E5E5E5` | body text |
-| Muted text | `#A3A3A3` | secondary text |
+## การนำทางในเล่ม
 
-กติกา:
+ใช้ชื่อและลำดับจาก [BookNavService](../src/app/services/book-nav.service.ts) ตาม [ตารางบทและเงื่อนไข](architecture.md#ui-state-flow) หน้าปกมีสารบัญสำหรับไปยังบทอื่น โลโก้พากลับ Cover ส่วนหัวมีลิงก์ Resume
 
-- Orange เป็นสีหลัก อย่าให้แดงแย่ง orange
-- Red ใช้แค่เล็กน้อยเพื่อให้รู้สึก fantasy/action
-- Green ใช้เฉพาะสถานะดี เช่น ready, success, available
-- Steel gray ใช้ช่วยให้ดำส้มไม่แบนเกินไป
-- หลีกเลี่ยง purple/blue เยอะ เพราะจะพาเว็บไปทาง cyberpunk คนละ mood
-
-## Section Naming
-
-ชื่อ section แบบใหม่:
-
-- Hero: Player Intro
-- About: Player Profile
-- Skills: Loadout
-- Projects: Quest Board
-- Services: Can Help With
-- Experience: Journey
-- Testimonials: Party Notes
-- Contact: Send a Message
-
-## Navbar
-
-Navbar should:
-
-- Show ApoRaviz logo only
-- Not show the full name
-- Keep menu short
-- Feel like a game menu but still readable
-
-Suggested labels:
-
-- Profile
-- Loadout
-- Quests
-- Help
-- Journey
-- Contact
+บนจอใหญ่ให้เมนูด้านบนและแถบด้านข้างชี้บทเดียวกัน บนมือถือใช้ตัวเลือกบทและปุ่มก่อนหน้าและถัดไป คงการใช้คีย์บอร์ด ลิงก์ข้ามไปยังเนื้อหา และการลดการเคลื่อนไหวตาม [วิธีทดสอบ](commands.md#manual-ui-check)
 
 ## Character Direction
 
@@ -184,9 +133,9 @@ Original armored axe heroine
 
 ## Design System Notes
 
-จากกติกากลางใน `ApoRaviz_Workspace_Docs/NEW_PROJECT_GUIDE.md` แนวที่เหมาะคือ:
+แนวทางสำหรับเล่มนี้
 
-- Portfolio grid
+- ใช้พื้นที่อ่านแบบเต็มจอ ให้บทยาวเลื่อนต่อได้บนมือถือ
 - Motion-driven แบบพอดี
 - Friendly typography
 - Avoid corporate templates
