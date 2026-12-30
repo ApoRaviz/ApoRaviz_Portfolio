@@ -27,7 +27,7 @@
 
 ## Do Next
 
-- [ ] อ่าน `docs/learning-resume.md` แล้วเริ่มจาก `Current Pointer`
+- [ ] เทียบรายการ Resume เดิมกับ [คู่มือรับช่วง](HANDOFF.md) เมื่อทำงานในส่วนนั้น
 - [ ] สร้าง Open Graph image จริง เช่น `public/portfolio-og.png` ขนาด 1200x630
 - [ ] เปลี่ยน `og:image` และ `twitter:image` ใน `src/index.html` ให้ใช้รูป Open Graph ใหม่
 - [x] ปรับ `Tool Loadout` ใน `PortfolioDataService` ให้ยึด skill จาก `public/resume.png`
@@ -60,7 +60,7 @@
 
 - [ ] เพิ่ม Git concepts ใน `ApoRaviz_Workspace_Docs`
 - [ ] เพิ่ม VitePress concepts ใน `ApoRaviz_Workspace_Docs`
-- [ ] บทเรียน reusable จาก Portfolio ให้ซึมเข้าหน้า topic ใน `ApoRaviz_Workspace_Docs` (ไม่ใช้ `projects/` แล้ว)
+- [ ] ตรวจความรู้ก่อนปิดงานตาม [กฎโครงการ](../AGENTS.md) และส่งลิงก์เรื่องที่เกี่ยวข้อง
 - [ ] วาง publish flow สำหรับโปรเจกต์ลูก
 - [ ] เพิ่ม unit tests สำหรับ service/form/SSR guards
 
@@ -70,7 +70,7 @@
 next-actions.md          = ตอนนี้ต้องทำอะไรต่อ
 implementation-plan.md   = roadmap ใหญ่ของ Portfolio
 progress.md              = สิ่งที่ทำเสร็จแล้ว
-learning-resume.md       = step เรียนแบบ AI สอนทีละจุด
+learning-resume.md       = บันทึกและรายการตรวจ Resume เดิม
 ApoRaviz_Workspace_Docs  = ความรู้กลางที่เอาไปเรียนซ้ำได้
 ```
 

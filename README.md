@@ -2,7 +2,7 @@
 
 `ApoRaviz_Portfolio` คือเว็บ profile และ showcase หลักของ ApoRaviz ใช้เล่าตัวตน ประสบการณ์ skill/loadout ผลงานจริง และ link ไปยังโปรเจกต์ลูก เช่น `ApoRaviz_Workspace_Docs` และ `ApoRaviz_Mooping`
 
-โปรเจกต์นี้ไม่ใช่พื้นที่เก็บบทเรียนกลางอีกต่อไป ถ้ามี concept, คำศัพท์, setup, Angular, Tailwind CSS, command หรือบทเรียนใหม่ ให้เพิ่มที่ `ApoRaviz_Workspace_Docs` แล้วให้ Portfolio ทำหน้าที่ link ไปหาเท่านั้น
+อ่าน [กฎโครงการ](AGENTS.md) และ [คู่มือรับช่วง](docs/HANDOFF.md) ก่อนทำงาน บทเรียนทั่วไปอยู่ตามหัวข้อใน WorkDocs
 
 ## What This Project Does
 
@@ -30,7 +30,7 @@ npm install
 npm run start
 ```
 
-Node version อ่านจาก `.nvmrc` ของ repo และอิง baseline กลางใน `../_docs/baseline.md`
+Node version อ่านจาก `.nvmrc` ของ repo และอิง baseline กลางใน `../ApoRaviz_Workspace_Docs/baseline.md`
 
 Open:
 
@@ -61,7 +61,7 @@ ApoRaviz_Workspace_Docs = central Thai learning docs, rules, Angular/Tailwind le
 ApoRaviz_Mooping        = app project, paused for now
 ```
 
-ถ้า Portfolio ทำให้เจอคำศัพท์หรือ pattern ใหม่ ให้สรุปกลับไปที่ `ApoRaviz_Workspace_Docs` ก่อน ไม่สร้างบทเรียนแยกใน repo นี้
+ก่อนส่งงานให้ AI ตรวจความรู้ตาม [กฎโครงการ](AGENTS.md) และใช้ลิงก์บทเดิมหากครอบคลุมแล้ว
 
 ## รับช่วงงาน
 

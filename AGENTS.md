@@ -4,39 +4,27 @@
 
 ไฟล์นี้เป็น shared working agreement สำหรับ Codex, Claude และ AI ตัวอื่น ให้อ่านก่อนแก้ code หรือ docs เสมอ
 
-## Project Mode
+## กฎร่วมของ ApoRaviz
 
-```text
-build
-```
+ใช้ [กฎกลาง 24 ข้อ](../ApoRaviz_Workspace_Docs/WORKSPACE_RULES.md#phase-1) และ [ขั้นตรวจความรู้](../ApoRaviz_Workspace_Docs/AI_UPDATE_RULE.md#knowledge-check) ร่วมกับข้อจำกัดของโครงการ ประเมินความเสี่ยงตามงาน อธิบายภาพรวมเป็นภาษาไทยก่อน ไม่สอบหรือขอให้เล่ากลับ ถ้าเจ้าของให้คุยอย่างเดียว ขอแผน หรือห้ามแก้ไฟล์ ให้งดเขียนทุกที่และตอบในห้องเดิม งดสร้างห้องเรียนหรือ Page เพิ่ม
 
-โปรเจกต์นี้เป็น **build / showcase** ไม่ใช่ learning project — เน้น ship งานโชว์ผลงาน, ถือว่า stack เข้าใจแล้ว เปิด `../ApoRaviz_Workspace_Docs` อ่านเอา, capture **เฉพาะของใหม่จริง** ที่ `../ApoRaviz_Workspace_Docs` ยังไม่มีกลับไป (lib ใหม่, pattern ที่ยังไม่เคยจด, gotcha, version bump)
+- ก่อนส่งมอบให้ AI ที่รับงาน [ตรวจงานเชิงรุก](../ApoRaviz_Workspace_Docs/WORKSPACE_RULES.md#proactive-review) ตามขอบเขตและความเสี่ยง เทียบเส้นทางผู้เข้าชมจากหน้าแนะนำไปถึงผลงานและลิงก์ปลายทางกับแนวทางภาพของเว็บ ตรวจการเข้าถึงบนมือถือ คีย์บอร์ด และการแสดงผลเมื่อเปิดลิงก์ตรงตามส่วนที่เปลี่ยน
+- ก่อนจบทุกงานรวมถึงคำถามและการวิเคราะห์ ให้ AI ที่รับงานตรวจความรู้เอง หากไม่มีประเด็นใช้ซ้ำให้งดแก้ ถ้ามีให้ค้นและอ่านบทเดิม ครบแล้วส่งลิงก์ ขาดหรือผิดให้เติมหรือแก้ที่เดิม สร้างบทใหม่เฉพาะเมื่อจำเป็นและยังไม่มีที่เหมาะ
+- ภายในขอบเขตที่อนุญาตให้บันทึกอัตโนมัติในเครื่องตาม [แนวทางเขียน](../ApoRaviz_Workspace_Docs/TEACHING_RULES.md) ใช้เฉพาะตัวอย่างที่ยืนยันได้และเปิดเผยได้ เก็บหลักฐานเฉพาะระบบในโครงการ ห้ามส่งข้อมูลลูกค้า ข้อมูลส่วนตัว ความลับ หรือบันทึกดิบไป WorkDocs
+- เมื่อแก้ WorkDocs ให้ทำตาม [ขั้นตรวจ WorkDocs](../ApoRaviz_Workspace_Docs/docs/HANDOFF.md#ตรวจเมื่อแก้ไข) จากรากคลังนั้นและตรวจหน้าที่เปลี่ยน แล้วแจ้งผล ลิงก์ หรือเหตุผลที่ไม่แก้ในห้องงานเดิม หากไม่มีโฟลเดอร์ข้างเคียงให้เทียบ [ต้นฉบับบน GitHub](https://github.com/ApoRaviz/ApoRaviz_Workspace_Docs) ตามสิทธิ์ รุ่นอาจต่างกัน ถ้ายังตรวจหรือเขียนไม่ได้ให้แจ้งส่วนที่ค้าง ห้ามเผยแพร่ก่อนได้รับคำสั่ง
 
 ## Project Snapshot
 
 - ทำอะไร: เว็บ profile / showcase / job site ของ ApoRaviz + hub link ไปโปรเจกต์ลูก
 - Stack: Angular + Tailwind CSS + standalone components + signals + SSR/prerender, deploy GitHub Pages
 - Node: ตาม `.nvmrc` / `../ApoRaviz_Workspace_Docs/baseline.md`
-- สถานะ: ใช้งานจริง (showcase) — **ไม่เรียน dev ในนี้แล้ว** การเรียนอยู่ที่ `ApoRaviz_DevEng`
+- ใช้งานเป็นเว็บแสดงผลงาน เก็บรายละเอียดเฉพาะของเว็บไซต์ในโครงการ
 
 รายละเอียดเต็มอยู่ใน `README.md` และ `docs/`
 
-## Workspace Rule (อ่าน doc กลางเสมอ)
+## Workspace Rule
 
-โปรเจกต์นี้เป็น child repo ของ workspace `ApoRaviz` ต้องยึดกฏกลางจาก `../ApoRaviz_Workspace_Docs` เสมอ:
-
-- `../ApoRaviz_Workspace_Docs/WORKSPACE_RULES.md` = บทบาท repo + stack default + boundary
-- `../ApoRaviz_Workspace_Docs/AI_UPDATE_RULE.md` = ความรู้ไหนไปไหน (Decision Table)
-- `../ApoRaviz_Workspace_Docs/baseline.md` = version baseline (Node/Angular/Tailwind/TS)
-- `../ApoRaviz_Workspace_Docs/NEW_PROJECT_GUIDE.md`
-
-ถ้าเปิด `../ApoRaviz_Workspace_Docs` ไม่ได้ (คนละเครื่อง / CI): https://github.com/ApoRaviz/ApoRaviz_Workspace_Docs
-
-หลักที่ห้ามลืม:
-
-- `../ApoRaviz_Workspace_Docs` = ความรู้กลางจัด**ตาม topic** (W3Schools ของ ApoRaviz) — ความรู้ reusable ให้ซึมเข้าหน้า topic เป็นตัวอย่าง
-- design / รายละเอียดเฉพาะ Portfolio อยู่ใน repo นี้
-- **Portfolio = โชว์ผลงานอย่างเดียว ไม่ใช่ที่เก็บบทเรียนกลาง** (ดู `../ApoRaviz_Workspace_Docs/WORKSPACE_RULES.md` หัวข้อ Portfolio Rule)
+ใช้ [รุ่นตั้งต้น](../ApoRaviz_Workspace_Docs/baseline.md) และ [คู่มือเริ่มโครงการ](../ApoRaviz_Workspace_Docs/NEW_PROJECT_GUIDE.md) เมื่อเกี่ยวข้อง เทียบรุ่นกับไฟล์และข้อกำหนดที่ใช้จริงในโครงการ
 
 ## Project-specific Skill
 
@@ -57,11 +45,11 @@ npm run test:ci
 ## Before Finishing
 
 - build/test รันแล้ว หรือบอกเหตุผลสั้น ๆ
-- ความรู้ reusable ไม่ค้างใน chat (build mode = capture เฉพาะของใหม่จริง)
+- ตรวจความรู้ตามกฎร่วมและรายงานผลรวมกับงานที่ส่งมอบ
 - handoff ให้ agent ถัดไปเข้าใจสถานะจากไฟล์ใน repo
 
 ## การรับช่วงงาน
 
-เริ่มจาก [คู่มือรับช่วง](docs/HANDOFF.md) แล้วอ่านเอกสารต้นทางตามหัวข้อ ตรวจ branch, HEAD และงานค้างก่อนใช้ข้อสรุปเดิม ทุกครั้งที่ได้ความรู้ใหม่ระหว่างทำงาน รวมถึงการวิเคราะห์ที่ไม่ได้แก้โค้ด ให้ตรวจข้อมูลซ้ำและปรับเอกสารของหัวข้อนั้นทันที ระบุวันที่ ฐานโค้ด หลักฐาน ผลกระทบ สิ่งที่ยังไม่ยืนยัน และวิธีตรวจต่อ หากเป็นข้อสันนิษฐานให้ระบุชัดเจน อัปเดตคู่มือรับช่วงเมื่อจุดเริ่มงานเปลี่ยน ห้ามใส่ข้อมูลลับ ข้อมูลลูกค้า หรือ log ดิบ และตรวจลิงก์ก่อนจบงาน
+เริ่มจาก [คู่มือรับช่วง](docs/HANDOFF.md) แล้วอ่านเอกสารต้นทางตามหัวข้อ ตรวจ branch, HEAD และงานค้างก่อนใช้ข้อสรุปเดิม เมื่อบันทึกภายในขอบเขตที่อนุญาต ให้ตรวจข้อมูลเดิมก่อนแก้ที่ต้นทาง ระบุวันที่ ฐานโค้ด หลักฐาน ผลกระทบ สิ่งที่ยังไม่ยืนยัน และวิธีตรวจต่อ หากเป็นข้อสันนิษฐานให้ระบุชัดเจน อัปเดตคู่มือรับช่วงเมื่อจุดเริ่มงานเปลี่ยน ห้ามใส่ข้อมูลลับ ข้อมูลลูกค้า หรือ log ดิบ และตรวจลิงก์ก่อนจบงาน
 
 งานทั่วไปใช้ main ใน checkout เดิมเมื่อไม่มีงานอื่นปะปน งานใหญ่ที่ต้องแยกการทดลองจึงพิจารณา branch หรือ worktree ตามขอบเขตที่ตกลง ตรวจผลของ CI และการเผยแพร่ก่อนส่งงานเสมอ

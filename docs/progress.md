@@ -45,7 +45,7 @@
 
 - `docs/next-actions.md` สำหรับงานถัดไปแบบสั้น
 - `docs/implementation-plan.md` สำหรับ roadmap ใหญ่
-- `docs/learning-resume.md` สำหรับโหมดเรียนแบบทำทีละ step
+- `docs/learning-resume.md` สำหรับประวัติและรายการตรวจ Resume
 
 ## Current Role
 
@@ -114,7 +114,7 @@ docs/progress.md
 
 ## Keep In Mind
 
-- ถ้าเจอ Angular concept, Tailwind CSS pattern, command pattern หรือศัพท์ใหม่ ให้เพิ่มบทเรียนที่ `ApoRaviz_Workspace_Docs`
+- ใช้ [กฎโครงการ](../AGENTS.md) ตรวจเนื้อหาเดิมและตัดสินใจก่อนบันทึกความรู้ใน WorkDocs
 - Portfolio ควรเพิ่ม project card ผ่าน `PortfolioDataService` ไม่ hardcode ใน HTML
 - Resume PDF/PNG เป็น source of truth ของข้อมูลอาชีพ ส่วนหน้าเว็บเขียนให้สั้นและอ่านง่ายกว่าได้
 - Hero/profile role ใช้ภาษาที่เจ้าของเว็บสบายใจได้ ไม่จำเป็นต้องใช้คำว่า `Senior` หรือ `expert`

@@ -6,12 +6,12 @@
 
 - `docs/next-actions.md` สำหรับงานถัดไปแบบสั้น
 - `docs/progress.md` สำหรับสิ่งที่ทำเสร็จแล้ว
-- `docs/learning-resume.md` สำหรับโหมดเรียนทีละ step
+- `docs/learning-resume.md` สำหรับประวัติและรายการตรวจ Resume
 
 ## Working Rules
 
 - Portfolio เป็น profile/showcase/job site และ project link hub เท่านั้น
-- บทเรียนกลาง, Angular concept, Tailwind CSS pattern, command pattern และศัพท์ใหม่ ต้องไปอยู่ที่ `ApoRaviz_Workspace_Docs`
+- ใช้ [กฎโครงการ](../AGENTS.md) ตรวจเนื้อหาเดิมและตัดสินใจก่อนบันทึกความรู้ใน WorkDocs
 - ข้อมูล project card ควรแก้ผ่าน `PortfolioDataService` ไม่ hardcode ใน HTML
 - `public/resume.pdf` และ `public/resume.png` คือ source of truth สำหรับข้อมูลอาชีพ
 - Hero/profile role ไม่จำเป็นต้องใช้คำว่า `Senior` หรือ `expert` ถ้าเจ้าของเว็บไม่อยากสื่อแบบนั้น แต่ `Build Journey` ใช้ตำแหน่งจริงตาม resume ได้
